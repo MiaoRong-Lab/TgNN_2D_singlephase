@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Training outputs
+results/
+4_no_label_parameter_results/
+*.ckpt
+
+# MODFLOW generated files
+final_head.dat
+singlephase.out
+transmissivity_new.dat
+transmissivity[0-9]*.dat
+observation.dat
+observation1.dat
+observation_k=*.dat
+coordinate.dat
+
+# Native build outputs and local executables
+*.o
+*.obj
+*.mod
+*.exe

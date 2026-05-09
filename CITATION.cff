@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "A Lagrangian dual-based theory-guided deep neural network"
+authors:
+  - family-names: "Rong"
+    given-names: "Miao"
+  - family-names: "Zhang"
+    given-names: "Dongxiao"
+  - family-names: "Wang"
+    given-names: "Nanzhe"
+doi: "10.1007/s40747-022-00738-1"
+date-published: "2022-04-25"
+preferred-citation:
+  type: article
+  title: "A Lagrangian dual-based theory-guided deep neural network"
+  authors:
+    - family-names: "Rong"
+      given-names: "Miao"
+    - family-names: "Zhang"
+      given-names: "Dongxiao"
+    - family-names: "Wang"
+      given-names: "Nanzhe"
+  journal: "Complex & Intelligent Systems"
+  volume: "8"
+  start: "4849"
+  end: "4862"
+  year: 2022
+  doi: "10.1007/s40747-022-00738-1"
